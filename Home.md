@@ -1,3 +1,5 @@
+#介绍
+##支持3d模型 支持数据动态变换 支持时间轴 
 # 配置
 ## android studio 配置ndk
 ### 在 Project Structure 中配置好 SDK、JDK、NDK 路径
